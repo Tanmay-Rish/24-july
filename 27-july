@@ -147,7 +147,7 @@ console.log(sum);
 
 let doubles = numbers.map(n=>n*2);
 console.log(doubles);
-
+//
 
 
 
