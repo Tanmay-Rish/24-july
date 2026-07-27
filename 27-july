@@ -86,6 +86,70 @@ else
 }
 
 
+// take 4 kinds of variable 
+
+/// 2 numbers(float and int)
+/// 2 string(float and int)
+/// 1 bool
+
+/// if bool is true ,treat it as 1 else 0
+
+/// the sum of all variable 
+
+////let sum = a+b+c+d+else
+
+// sum should be float and till tw o decimal digit 
+
+
+let a = 25;
+let b = 30.0;
+let c = "12";
+let d = "15.5";
+let c1 = parseInt(c);
+let d1 = parseFloat(d);
+let e = Number(true);
+
+let sum = a+b+c1+d1+e;
+
+console.log(sum);
+
+
+let numbers = [10,20,30,40,50];
+let array2d =[[10,20],[30,40],[50,60]];
+
+
+console.log(numbers);
+console.log(array2d);
+
+let fruits = ["Apple", "Banana" , "Mango" ,"Kiwi"]; // all this aray are of fixed in size. But in js it is stored in heap so it is not having fixed size .
+
+numbers.push(60);
+console.log(numbers);
+
+array2d.push([70,80]);
+console.log(array2d);
+
+//iterating
+let sum =0 ;
+for (let  i =0 ;i<numbers.length; i++)
+{
+    sum+=numbers[i];
+}
+console.log("Sum : "+sum);
+
+
+numbers.forEach(function(value){
+    sum += value ;
+    console.log(value);
+
+});
+console.log(sum);
+
+let doubles = numbers.map(n=>n*2);
+console.log(doubles);
+
+
+
 
 str1 = "231a23.23pw"
 }
